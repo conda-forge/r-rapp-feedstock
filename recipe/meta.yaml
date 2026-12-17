@@ -3,7 +3,7 @@
 
 package:
   name: r-rapp
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 5af14ce5190d20d9a0dfead9677b0d437a4c2aedf13b63666130404ee1bf77fb
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
